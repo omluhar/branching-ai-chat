@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #0d0d0f;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ReactFlow overrides */
+.react-flow__controls button {
+  background: #1c1c1f !important;
+  border-color: #26262b !important;
+  color: #9ca3af !important;
+}
+.react-flow__controls button:hover {
+  background: #26262b !important;
+  color: #fff !important;
+}
+.react-flow__node {
+  font-size: 12px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #313138; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #7c6af7; }
